@@ -1,0 +1,22 @@
+{
+  "name": "openapi-for-prisma",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "IKFT",
+  "license": "ISC",
+  "description": "Generate OpenAPI schema from prisma.schema",
+  "dependencies": {
+    "@mrleebo/prisma-ast": "^0.13.0",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "OpenAPI",
+    "prisma",
+    "schema"
+  ]
+}
